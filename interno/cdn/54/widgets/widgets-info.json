@@ -12843,6 +12843,39 @@
     "group": 7
   },
   {
+    "name": "busca-pc392",
+    "manifest": {
+      "name": "busca-pc392",
+      "label": "Busca PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Busca de vazamentos (código, OS, rua) no cabeçalho e avisos depois de cada ação.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 400,
+        "height": 36
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/busca-pc392/",
+    "icon": "widgets/busca-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "devolver-os-pc392",
     "manifest": {
       "name": "devolver-os-pc392",
@@ -12905,6 +12938,72 @@
     "i18nDescription": {},
     "uri": "widgets/effico-executive/",
     "icon": "widgets/effico-executive/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "filtro-pc392",
+    "manifest": {
+      "name": "filtro-pc392",
+      "label": "Filtro geral PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Filtro do cabeçalho: período, tipo de vazamento e regional, aplicado a todas as camadas e data views do app.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 900,
+        "height": 36
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/filtro-pc392/",
+    "icon": "widgets/filtro-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "fluxo-os-pc392",
+    "manifest": {
+      "name": "fluxo-os-pc392",
+      "label": "Fluxo de OS PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Fluxo de OS em 4 etapas (Sem OS, Com OS em validação, Reabertura, Confirmados): registrar OS, validar e devolver.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1400,
+        "height": 800
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/fluxo-os-pc392/",
+    "icon": "widgets/fluxo-os-pc392/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -12975,6 +13074,39 @@
     "group": 7
   },
   {
+    "name": "pendencias-pc392",
+    "manifest": {
+      "name": "pendencias-pc392",
+      "label": "Pendências PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Cartões clicáveis com o que precisa de ação (aguardando OS, validação, devolvidos, programação do dia).",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 320,
+        "height": 420
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/pendencias-pc392/",
+    "icon": "widgets/pendencias-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "previsto-realizado-pc403",
     "manifest": {
       "name": "previsto-realizado-pc403",
@@ -13031,6 +13163,39 @@
     "i18nDescription": {},
     "uri": "widgets/produtividade-pc403/",
     "icon": "widgets/produtividade-pc403/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "programacao-pc392",
+    "manifest": {
+      "name": "programacao-pc392",
+      "label": "Programação PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Programação semanal das equipes (substitui o Workforce), com programado × realizado a partir dos relatórios.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 700
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/programacao-pc392/",
+    "icon": "widgets/programacao-pc392/icon.svg",
     "order": 700,
     "group": 7
   },
