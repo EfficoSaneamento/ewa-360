@@ -12810,6 +12810,69 @@
     "group": 2
   },
   {
+    "name": "falcao-operacional",
+    "manifest": {
+      "name": "falcao-operacional",
+      "label": "Falcão SST | Operacional",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "EFFICO",
+      "description": "Gestão operacional por contrato, com acesso ArcGIS restrito e componentes compartilhados.",
+      "properties": {
+        "notShareDynamicModules": true,
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "pt-br",
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/falcao-operacional/",
+    "icon": "widgets/falcao-operacional/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "assertividade-pc392",
+    "manifest": {
+      "name": "assertividade-pc392",
+      "label": "Confirmados e assertividade PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Cartão com os vazamentos confirmados pelo cliente e a taxa de assertividade (confirmados ÷ validados pelo cliente).",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 300,
+        "height": 110
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/assertividade-pc392/",
+    "icon": "widgets/assertividade-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "bonificacao-pc392",
     "manifest": {
       "name": "bonificacao-pc392",
@@ -12872,6 +12935,69 @@
     "i18nDescription": {},
     "uri": "widgets/busca-pc392/",
     "icon": "widgets/busca-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "cartoes-inicio-pc392",
+    "manifest": {
+      "name": "cartoes-inicio-pc392",
+      "label": "Cartões do Início PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Relatórios, km, ligações, apontados e confirmados (assertividade) com tendência dos últimos 30 dias e minigráfico semanal.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1400,
+        "height": 110
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/cartoes-inicio-pc392/",
+    "icon": "widgets/cartoes-inicio-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "controle-licencas",
+    "manifest": {
+      "name": "controle-licencas",
+      "label": "Controle de Licenças",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Controle de licenças corporativas: licenças, usuários vinculados, centros de custo, rateio fixo e conciliação, gravados em tabelas do ArcGIS Online.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 760
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/controle-licencas/",
+    "icon": "widgets/controle-licencas/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -13070,6 +13196,39 @@
     "i18nDescription": {},
     "uri": "widgets/indicadores-pc392/",
     "icon": "widgets/indicadores-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "monitoramento-pc392",
+    "manifest": {
+      "name": "monitoramento-pc392",
+      "label": "Central de Monitoramento PC 392",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Central de Monitoramento: indicadores, avisos de vazamento de rede (cano quebrado / remendado) e mapa.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1400,
+        "height": 800
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/monitoramento-pc392/",
+    "icon": "widgets/monitoramento-pc392/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -13289,6 +13448,72 @@
     "i18nDescription": {},
     "uri": "widgets/timesheet-pc403/",
     "icon": "widgets/timesheet-pc403/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "veiculos-pc392",
+    "manifest": {
+      "name": "veiculos-pc392",
+      "label": "Veículos PC 392 (Contele)",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Monitoramento dos veículos das equipes (Contele Fleet): carrinho no mapa, situação, motorista e trajeto do dia.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1400,
+        "height": 800
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/veiculos-pc392/",
+    "icon": "widgets/veiculos-pc392/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "visao-executiva-pc392",
+    "manifest": {
+      "name": "visao-executiva-pc392",
+      "label": "Visão Executiva PC 392 (modo TV)",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Monitoramento de vazamentos de rede e veículos das equipes numa tela só, escura e com letras grandes, para TV.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1600,
+        "height": 900
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/visao-executiva-pc392/",
+    "icon": "widgets/visao-executiva-pc392/icon.svg",
     "order": 700,
     "group": 7
   }
