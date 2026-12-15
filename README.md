@@ -27,6 +27,8 @@ https://efficosaneamento.github.io/ewa-360/
 1. `atualizar-site.ps1 -Homolog`, commit e push: a novidade aparece só em `/ewa-360/homolog/`.
 2. Aprovou? `atualizar-site.ps1 -Promover`, commit e push: o interno recebe exatamente a versão testada.
 
+**Fora do menu do oficial (desde 15/12/2026):** Timesheet, enquanto é ajustado na homologação. A página continua abrindo pelo link `/ewa-360/interno/?page=Timesheet` (gestores: Demandas, Produtividade e BM). Para voltar ao menu, esvazie `$ForaDoMenuOficial` no `atualizar-site.ps1` e gere de novo.
+
 O bloqueio de gravação fica em `homolog-aviso.html`. A página Indicadores vem de uma tabela do ArcGIS, então mudanças nela não passam por aqui.
 
 Código-fonte dos widgets: `C:\exb\client\your-extensions\widgets` (effico-executive, timesheet-pc403,

@@ -9,6 +9,14 @@ param([switch]$ComSabesp, [switch]$Homolog, [switch]$Promover)
 $ErrorActionPreference = 'Stop'
 $site = $PSScriptRoot
 $utf8 = New-Object System.Text.UTF8Encoding($false)
+# Páginas fora do menu do OFICIAL (interno/) enquanto são ajustadas na homologação; continuam abrindo por link
+# (?page=Timesheet), então os gestores ainda chegam a Demandas, Produtividade e BM. Para voltar ao menu: lista vazia.
+$ForaDoMenuOficial = @('Timesheet')   # 15/12/2026
+function Set-ForaDoMenu($cdnN) {
+  if (-not $ForaDoMenuOficial.Count) { return }
+  node (Join-Path $site 'ocultar-menu.js') $cdnN @ForaDoMenuOficial
+  if ($LASTEXITCODE -ne 0) { throw 'nao consegui tirar as paginas do menu' }
+}
 function Get-VersaoCdn($pasta) {
   $c = Join-Path $pasta 'cdn'
   if (-not (Test-Path $c)) { return 0 }
@@ -33,6 +41,7 @@ if ($Promover) {
   if ($LASTEXITCODE -ge 8) { throw "copia incompleta: apague $novo e rode de novo (o index.html de interno/ nao mudou)" }
   $global:LASTEXITCODE = 0
   Get-ChildItem $h -File | Where-Object { $_.Name -ne 'index.html' } | Copy-Item -Destination $i -Force
+  Set-ForaDoMenu $novo
   [IO.File]::WriteAllText((Join-Path $i 'index.html'), $limpo, $utf8)
   # fica so a versao anterior, para quem esta com a pagina aberta
   Get-ChildItem (Join-Path $i 'cdn') -Directory | Where-Object { $_.Name -match '^\d+$' -and [int]$_.Name -ne $vh -and [int]$_.Name -ne $vi } | ForEach-Object { [IO.Directory]::Delete('\\?\' + $_.FullName, $true) }
@@ -86,6 +95,7 @@ foreach ($n in ($apps | ForEach-Object { $_[1] })) {
   if (-not (Get-ChildItem (Join-Path $dest 'cdn') -Recurse -Filter pc403.js | Where-Object { $_.FullName -match 'shared-code' })) {
     throw "$n sem widgets/shared-code/pc403.js: rode 'npm run build:for-download' em C:\exb\client e tente de novo"
   }
+  if ($n -eq 'interno') { Set-ForaDoMenu (Join-Path $dest "cdn\$(Get-VersaoCdn $dest)") }
   if ($n -eq 'homolog') {
     $ix = Join-Path $dest 'index.html'
     $html = [IO.File]::ReadAllText($ix, $utf8)
