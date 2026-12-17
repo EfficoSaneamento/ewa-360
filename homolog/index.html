@@ -1,9 +1,11 @@
 <!doctype html><html lang="en-us"><head><!--HOMOLOG--><script>
 /* Versão de homologação: lê os dados reais, mas não grava nada (incluir, alterar e apagar são barrados aqui). */
 (function () {
-  var MSG = 'Homologação: nada é gravado nesta versão de teste. Para lançar de verdade, use o endereço oficial.';
+  var MSG = 'Homologação: nada é gravado nos dados reais. Só as atividades do Timesheet ficam numa tabela de TESTE, separada da oficial.';
   var GRAVA = /\/(applyEdits|addFeatures|updateFeatures|deleteFeatures|addAttachment|updateAttachment|deleteAttachments|calculate|append|truncate|uploads|addToDefinition|updateDefinition|deleteFromDefinition|addItem|updateItem|update|delete|share|unshare|publish)(\/|\?|#|$)/i;
-  function barra (u) { return /arcgis/i.test(u) && GRAVA.test(u); }
+  /* exceção: a tabela de TESTE das atividades (pc403_atividades_teste) aceita incluir e alterar, para testar o Timesheet por datas */
+  var TESTE = /\/rest\/services\/pc403_atividades_teste\/FeatureServer\/0\/(addFeatures|updateFeatures)(\?|$)/i;
+  function barra (u) { return /arcgis/i.test(u) && GRAVA.test(u) && !TESTE.test(u); }
   function avisa () { var e = document.getElementById('homolog-aviso'); if (e) { e.style.outline = '4px solid #b23b3b'; setTimeout(function () { e.style.outline = ''; }, 1500); } }
   var original = window.fetch;
   window.fetch = function (alvo, op) {
@@ -20,7 +22,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     var d = document.createElement('div');
     d.id = 'homolog-aviso';
-    d.textContent = 'HOMOLOGAÇÃO · versão de teste · nada é gravado';
+    d.textContent = 'HOMOLOGAÇÃO · versão de teste · dados reais não são alterados';
     d.style.cssText = 'position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:2147483647;pointer-events:none;background:#c27c12;color:#fff;font:700 12px "Segoe UI",Arial,sans-serif;padding:7px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap';
     document.body.appendChild(d);
     var f = document.createElement('div');
@@ -30,7 +32,7 @@
     setInterval(function () { if (document.title.indexOf('[TESTE]') !== 0) document.title = '[TESTE] ' + document.title; }, 1000);
   });
 })();
-</script><!--/HOMOLOG--><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><title>[TESTE] PC 403 - MODELAGEM SABESP_Template 1</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/65/"/><style>* {
+</script><!--/HOMOLOG--><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><title>[TESTE] PC 403 - MODELAGEM SABESP_Template 1</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/66/"/><style>* {
 				scrollbar-color: var(--light-600) transparent;
 			}
 			html, body{
@@ -112,7 +114,7 @@
 				"arcgisJsApiUrl": "https://js.arcgis.com/5.1/",
 				"calciteComponentsUrl": "https://js.arcgis.com/calcite-components/5.1.1/",
 				"isDevEdition": true,
-				"buildNumber": "65",
+				"buildNumber": "66",
 				"isBuilder": false,
 				"isSite": false,
 				"isInPortal": false
