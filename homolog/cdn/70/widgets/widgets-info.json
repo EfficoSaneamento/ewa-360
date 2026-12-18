@@ -13233,6 +13233,36 @@
     "group": 7
   },
   {
+    "name": "monitoramento-pc403",
+    "manifest": {
+      "name": "monitoramento-pc403",
+      "label": "Monitoramento PC 403 (modo TV)",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Effico Saneamento",
+      "description": "Tela de monitoramento do contrato PC 403 para a diretoria: produtos, prazos, Sabesp, medição e equipe, escura e com letras grandes, para TV.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "defaultSize": {
+        "width": 1600,
+        "height": 900
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {
+        "hasSettingPage": false
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/monitoramento-pc403/",
+    "icon": "widgets/monitoramento-pc403/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "pendencias-pc392",
     "manifest": {
       "name": "pendencias-pc392",
